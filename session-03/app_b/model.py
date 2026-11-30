@@ -7,11 +7,11 @@ from openai import OpenAI
 
 
 def create_client():
-    """Connect to OpenRouter using the key saved in .env."""
+    """Connect to the provider using the address and key saved in .env."""
     load_dotenv()
     return OpenAI(
-        base_url="https://openrouter.ai/api/v1",
-        api_key=os.environ["OPENROUTER_API_KEY"],
+        base_url=os.environ["LLM_BASE_URL"],
+        api_key=os.environ["LLM_API_KEY"],
     )
 
 
