@@ -46,3 +46,4 @@ The Session 3 apps read the key and the base URL from `.env` too, but they keep 
 
 - `session-03`: reading code you didn't write. App A, App B and its prediction sheets, the path drills, and the syntax card.
 - `session-04`: five broken apps to debug. Start with `session-04/README.md`.
+- `session-06`: the test set examples from class. Two prompts with the same score, and the study buddy with its rubric. Start with `session-06/README.md`.
